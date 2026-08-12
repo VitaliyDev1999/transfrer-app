@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ConsoleAppTest": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
